@@ -16,9 +16,7 @@ Copy code
          |_______|
 C++ 코드 예제
 이 예제에서는 Context 클래스가 현재 상태와 이전 상태를 추적하도록 설계합니다. 이를 통해 상태 B에서 C로의 전환 조건을 확인할 수 있습니다.
-
-cpp
-Copy code
+```cpp
 #include <iostream>
 #include <memory>
 
@@ -91,6 +89,7 @@ int main() {
     // Then it automatically transitions to D as per the logic in State C.
     return 0;
 }
+```
 이 코드는 Context 클래스가 현재 상태(currentState)와 이전 상태(previousState)를 관리하도록 구현합니다. Context::transitionTo 메서드는 새 상태로의 전환을 처리하며, 이전 상태를 현재 상태로 업데이트합니다. 상태 B에서는 Context::wasPreviousStateA 메서드를 호출하여 이전 상태가 A였는지 확인하고, 이 조건에 따라 다음 상태를 결정합니다.
 
 이 구현은 상태 B에서 C로의 전환을 이전 상태가 A였을 때만 허용하는 조건을 만족시킵니다. 상태 C에서는 자동으로 상태 D로 전환됩니다.
