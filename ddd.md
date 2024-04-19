@@ -1,0 +1,1 @@
+https://github.com/cocobo2369/DesignPattern/wiki/state-pattern-diagram
